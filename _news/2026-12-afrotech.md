@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Received a second AfroTech Girls scholarship award.
+Awarded the AfroTech Girls Scholarship for a second year.
