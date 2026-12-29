@@ -7,7 +7,7 @@ nav: true
 nav_order: 3
 ---
 
-## Teaching and Mentoring
+## teaching and mentoring
 
 **2025–2026**
 
@@ -25,7 +25,7 @@ nav_order: 3
 
 ---
 
-## Outreach and Leadership
+## outreach and leadership
 
 **2026–Present**
 
@@ -52,7 +52,7 @@ nav_order: 3
 
 ---
 
-## Honours and Awards
+## honours and awards
 
 **2026**
 
