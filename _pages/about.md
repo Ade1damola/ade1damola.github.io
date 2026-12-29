@@ -25,7 +25,20 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-<div style="display: flow-root" markdown="1">
+<style>
+  /* phones: bio starts below the photo; wider screens: bio stays in its own column beside it */
+  .bio {
+    clear: both;
+  }
+  @media (min-width: 576px) {
+    .bio {
+      clear: none;
+      display: flow-root;
+    }
+  }
+</style>
+
+<div class="bio" markdown="1">
 
 I am a Systems Engineering graduate of the University of Lagos, with a first class degree (CGPA 4.80/5.00). I ranked 3rd of 103 students in my department.
 
